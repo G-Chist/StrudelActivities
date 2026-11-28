@@ -1,9 +1,6 @@
 // @title MyTinySong
 // @by G-Chist
-
-setcpm(45/4)
-
-$: n(irand(8).seg(16))
+$: n(irand(8).seg(8))
   .superimpose(x=>x.add(36).fast(2))
   .penv(1.5)
   .scale("c2:phrygian")
