@@ -2,11 +2,11 @@
 // @by G-Chist
 $: n("8 5 0 3")
   .superimpose(x=>x.add(36).fast(2))
-  .penv(1.5)
+  .penv(0.5)
   .sometimes(
     x=>x
-      .ply(4)
-      .lpf(200)
+      .ply(2)
+      .lpf(600)
   )
   .scale("c2:phrygian")
   .sound("tri, sine")
