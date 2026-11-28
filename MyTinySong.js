@@ -6,7 +6,7 @@ $: n("8 5 0 3")
   .sometimes(
     x=>x
       .ply(2)
-      .lpf(600)
+      .lpf(100)
   )
   .scale("c2:phrygian")
   .sound("tri, sine")
