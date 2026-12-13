@@ -1,0 +1,13 @@
+setcpm(160/4)
+
+$: n("[0 1] 0 [0 2] [0 4] 8 3")
+  .scale("<C5:minor C4:minor C3:minor C2:minor>")
+  .s("[saw, square, pink]")
+  .lpf(3600)
+  .adsr(".001:.071:.25:.071")
+  .penv(0.1)
+  .distort(2)
+  .lpf(2600)
+  .lpenv(4).adsr(".001:.071:.15:.071")
+  .hpf(800)
+  .room(0.2).size(2)
