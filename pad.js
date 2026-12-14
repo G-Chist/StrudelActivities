@@ -1,18 +1,23 @@
-setcpm(45/8)
+setcpm(45/4)
 
-$: n("[8, 13, 18] [5, 10, 15] [0, 5, 10] [3, 8, 13]")
-  .scale("<C5:minor C4:minor C3:minor C2:minor>")
-  .s("sine")
+$: n("8 5 0 3")
+  .scale("<C4:locrian C3:locrian C2:locrian>")
+  .s("sine, tri:0:0.2")
+
+  // Chorus
+  .chorus(.5)
+  
+  // Pitch glide
+  .penv("-0.5").pattack("0.5")
 
   // Amp envelope
-  .attack(0.171)
-  .decay(0.520)
-  .sustain(0.75)
+  .attack(3)
+  .decay(0.50)
+  .sustain(1)
   .release(1.0)
 
   // Low pass filter
-  .lpf(630)
-  .lpq(12.4)
+  .lpf(60)
 
   // Filter envelope
   .lpenv(3)
@@ -26,4 +31,4 @@ $: n("[8, 13, 18] [5, 10, 15] [0, 5, 10] [3, 8, 13]")
   .roomsize(1)
   
   // Output volume
-  .gain(1.5)
+  .gain(0.1)
